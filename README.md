@@ -1,5 +1,5 @@
 <h1 align="center">Hii I'm Saloni!!</h1>
-<h3 align="center">👩‍💻Aspiring Software Engineer · Open Source Contributor</h3>
+<h2 align="center">👩‍💻Aspiring Software Engineer · Open Source Contributor</h2>
 
 <div align="center">
   <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
@@ -7,7 +7,7 @@
   <img src="https://miro.medium.com/1*0HMd3UBqpu478hk_HbhEaA.png" height="25" width="80" alt="Leetcode logo"  />
 </div>
 
-<h5 align="left">-🎓Currently: Second-year B.Tech CSE student at Parul University, actively contributing to open source for **GSoC 2027 <br>-🎲Interested in software development, web technologies, AI, and problem solving <br>- 🔭 Pursuing Computer Science Engineering<br>-🧩 Currently learning Python and Machine Learning<br></h5>
+<h4 align="left">-🎓Currently: Second-year B.Tech CSE student at Parul University, actively contributing to open source for **GSoC 2027 <br>-🎲Interested in software development, web technologies, AI, and problem solving <br>- 🔭 Pursuing Computer Science Engineering<br>-🧩 Currently learning Python and Machine Learning<br></h4>
 
 
 
@@ -41,13 +41,18 @@
 </div>
 
 <h3 align="left">🚀Open Source & Highlights</h3>
-<h5>🧰Apache Maven ([`apache/maven-executor`](https://github.com/apache/maven-executor)) — Contributed PR `#97` (*Expand build instructions*, fixing `#18`)</h5>
-<h5>📕NovaLearn — AI-powered study companion for summarizing notes and generating interactive quizzes.</h5>
-<h5>🌎Geoparse — Geospatial search tool for detecting and correcting city/country spelling errors.</h5>
+<h4>🧰Apache Maven ([`apache/maven-executor`](https://github.com/apache/maven-executor)) — Contributed PR `#97` (*Expand build instructions*, fixing `#18`)</h4><br><h4>📕NovaLearn — AI-powered study companion for summarizing notes and generating interactive quizzes.</h4><br><h4>🌎Geoparse — Geospatial search tool for detecting and correcting city/country spelling errors.</h4>
 
 <h5 align="left">🔥Tech and Focus:<br><br>🚀Java, C++, C, HTML, CSS, OOP in C++<br>💻Data Structures and Algorithms<br>📚 Exploring Software Development & AI/ML<br>🌱Full Stack Development<br>♣️Building projects with C++, Java & Web Technologies</h5><br>
 <br>
 <br>
 <div align="center">
-  <img height="500" width="900" src="https://i.pinimg.com/originals/49/71/a2/4971a2415310f4da8528783803dd3626.png"/>
+  <img width="420" src="https://i.pinimg.com/originals/49/71/a2/4971a2415310f4da8528783803dd3626.png"/>
 </div>
+
+📊 GitHub Activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=salonikm65&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=salonikm65&theme=tokyonight&hide_border=true" />
+</p>
