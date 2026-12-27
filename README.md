@@ -2,9 +2,9 @@
 <h2 align="center">👩‍💻Aspiring Software Engineer · Open Source Contributor</h2>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white https://www.linkedin.com/in/saloni-kumari-859ba637a" height="25" alt="linkedin logo"  />
-  <img src="[https://img.shields.io/static/v1?message=HackerRank&logo=hackerrank&label=&color=2EC866&logoColor=white&labelColor=&style=for-the-badge https://img.shields.io/badge/HackerRank-2EC866?style=flat&logo=hackerrank&logoColor=white https://www.hackerrank.com/](https://img.shields.io/badge/HackerRank-2EC866?style=flat&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/)" height="25" alt="hackerrank logo"  />
-  <img src="[https://miro.medium.com/1*0HMd3UBqpu478hk_HbhEaA.png](https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/Saloni65/)" height="25" width="80" alt="Leetcode logo"  />
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saloni-kumari-859ba637a" height="25" alt="linkedin logo"  />
+  <img src="https://img.shields.io/badge/HackerRank-2EC866?style=flat&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/" height="25" alt="hackerrank logo"  />
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/Saloni65/" height="25" width="80" alt="Leetcode logo"  />
 </div>
 
 <h4 align="left">-🎲Interested in software development, web technologies, AI, and problem solving <br>- 🔭 Pursuing Computer Science Engineering<br>-🧩 Currently learning Python and Machine Learning<br></h4>
