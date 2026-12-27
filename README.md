@@ -36,7 +36,7 @@
   <img width="12" />
    <img src="https://blog.github.com/wp-content/uploads/2025/04/darklight.png" height="40" alt="Github logo" />
    <img width="12"/>
-  <img src="[https://code.visualstudio.com/opengraphimg/opengraph-blog.png](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThcpCAhJO8qmqLj8oXtH26kRzygL9APIjWeclkQ7P9sW12u-cds8fBww1i&s=10)" height="40" alt="VS Code logo" />
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThcpCAhJO8qmqLj8oXtH26kRzygL9APIjWeclkQ7P9sW12u-cds8fBww1i&s=10" height="40" alt="VS Code logo" />
    <img width="12"/>
 </div>
 
