@@ -1,43 +1,29 @@
-<h1 align="center">Hii I'm Saloni!!</h1>
-<h2 align="center">👩‍💻Aspiring Software Engineering</h2>
+## Hi, I'm Saloni! 👋
 
-<div align="center">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  <img src="https://img.shields.io/static/v1?message=HackerRank&logo=hackerrank&label=&color=2EC866&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="hackerrank logo"  />
-  <img src="https://miro.medium.com/1*0HMd3UBqpu478hk_HbhEaA.png" height="25" width="80" alt="Leetcode logo"  />
-</div>
+### Aspiring Software Engineer · Open Source Contributor
 
-<h4 align="left">-🎲Interested in software development, web technologies, AI, and problem solving <br>- 🔭 Pursuing Computer Science Engineering<br>- Currently learning Python and Machine Learning<br></h4>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saloni-kumari-859ba637a)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/Saloni65/)
+[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=flat&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/)
 
+- 🔭 **Currently:** Second-year B.Tech CSE student at Parul University, preparing for **GSoC 2027**
+- 🌱 **Exploring:** Open source (Apache Maven), AI/ML, and Python
+- 💻 **Core Focus:** Data Structures & Algorithms, OOP, and full-stack web development
 
+---
 
-<h3 align="left">🛠 Language and tools</h3>
+### 🛠 Languages & Tools
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 
+---
 
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://i.pinimg.com/1200x/99/f8/87/99f887833c475448723d3c9ac16c179b.jpg" height="40" alt="C++ logo" />
-  <img width="12" />
-</div>
-
-
-
-<h4 align="left">🔥My Stats :<br><br>🚀JAVA, C++, C, HTML, CSS, OOPS in C++<br>💻Data Structure and Algorithm<br>📚 Exploring Software Development & AI/ML<br>🌱Full Stack Development<br>♣️Building projects with C++, Java & Web Technologies</h4><br>
-<br>
-<br>
-<div align="center">
-  <img height="500" width="900" src="https://i.pinimg.com/originals/49/71/a2/4971a2415310f4da8528783803dd3626.png"/>
-</div>
-
+### 🚀 Open Source & Highlights
+- **Apache Maven ([`apache/maven-executor`](https://github.com/apache/maven-executor))** — Contributed PR `#97` (*Expand build instructions*, fixing `#18`).
+- **NovaLearn** — AI-powered study companion for summarizing notes and generating quizzes.
+- **Geoparse** — Geospatial search tool in Python for detecting and correcting city/country spelling errors.
