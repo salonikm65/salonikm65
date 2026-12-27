@@ -43,7 +43,7 @@
 <h3 align="left">🚀Open Source & Highlights</h3>
 <h4>🧰Apache Maven ([`apache/maven-executor`](https://github.com/apache/maven-executor)) — Contributed PR `#97` (*Expand build instructions*, fixing `#18`)<br>📕NovaLearn — AI-powered study companion for summarizing notes and generating interactive quizzes.<br>🌎Geoparse — Geospatial search tool for detecting and correcting city/country spelling errors.</h4>
 
-<h5 align="left">🔥Tech and Focus:<br><br>🚀Java, C++, C, HTML, CSS, OOP in C++<br>💻Data Structures and Algorithms<br>📚 Exploring Software Development & AI/ML<br>🌱Full Stack Development<br>♣️Building projects with C++, Java & Web Technologies</h5><br>
+<h4 align="left">🔥Tech and Focus:<br><br>🚀Java, C++, C, HTML, CSS, OOP in C++<br>💻Data Structures and Algorithms<br>📚 Exploring Software Development & AI/ML<br>🌱Full Stack Development<br>♣️Building projects with C++, Java & Web Technologies</h4><br>
 <br>
 <br>
 <div align="center">
