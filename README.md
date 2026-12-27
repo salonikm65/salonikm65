@@ -46,13 +46,7 @@
 <h4 align="left">🔥Tech and Focus:<br><br>🚀Java, C++, C, HTML, CSS, OOP in C++<br>💻Data Structures and Algorithms<br>📚 Exploring Software Development & AI/ML<br>🌱Full Stack Development<br>♣️Building projects with C++, Java & Web Technologies</h4><br>
 <br>
 <br>
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salonikm65/salonikm65/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/salonikm65/salonikm65/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/salonikm65/salonikm65/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
+
 <div align="center">
   <img width="420" src="https://i.pinimg.com/originals/49/71/a2/4971a2415310f4da8528783803dd3626.png"/>
 </div>
@@ -60,6 +54,13 @@
 📊 GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=salonikm65&show_icons=true&theme=tokyonight&hide_border=true" />
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=salonikm65&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salonikm65/salonikm65/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/salonikm65/salonikm65/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/salonikm65/salonikm65/output/github-contribution-grid-snake.svg" />
+  </picture>
 </p>
