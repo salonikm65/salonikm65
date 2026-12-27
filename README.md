@@ -58,9 +58,5 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salonikm65/salonikm65/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/salonikm65/salonikm65/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/salonikm65/salonikm65/output/github-contribution-grid-snake.svg" />
-  </picture>
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="Saloni's 3D GitHub Contribution Graph" />
 </p>
