@@ -47,10 +47,6 @@
 <br>
 <br>
 
-<div align="center">
-  <img width="220" src="https://i.pinimg.com/originals/49/71/a2/4971a2415310f4da8528783803dd3626.png"/>
-</div>
-
 📊 GitHub Activity
 
 <p align="center">
