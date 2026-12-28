@@ -38,6 +38,8 @@
    <img width="12"/>
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThcpCAhJO8qmqLj8oXtH26kRzygL9APIjWeclkQ7P9sW12u-cds8fBww1i&s=10" height="40" alt="VS Code logo" />
    <img width="12"/>
+   <img src="https://officechai.com/wp-content/uploads/2026/11/1_AUBgs2JC8q_8nhilmEMoYg.png" height="40" alt="Canva logo" />
+   <img width="12"/>
 </div>
 
 <h3 align="left">🚀Open Source & Highlights</h3>
